@@ -68,6 +68,10 @@ npm run dev
 
 The app runs at `http://localhost:5000`.
 
+## Security
+
+This app stores SSNs, dates of birth, and bank routing/account numbers, and it has no built-in authentication. It is designed to run on your own machine and therefore binds to `127.0.0.1` by default. Set `HOST` to an explicit address only when a trusted reverse proxy or network is in place; anyone who can reach the port can otherwise read and modify every tax record. Do not expose it directly to the internet. JSON responses are redacted before they are written to the log, but logs are still sensitive and should be protected.
+
 ## Filing Status
 
 Default: **Married Filing Jointly** (configurable in Profile tab)
